@@ -1,0 +1,117 @@
+.flexcontainer1{
+    display: flex;
+    justify-content: end;
+    flex-direction: row;
+    height: 10px;
+    align-items: center;
+}
+.flexcontainer1 > div{
+    width: 100px;
+    height: 30px;
+}
+img{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+    @keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .q{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+header{
+    background-color: black;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+}
+a:link{
+    color: white;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+a:visited{
+    color: white;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: darkgray;
+    margin: 5px;
+    padding: 20px;
+    width: auto;
+    border-radius: 10px;
+}
+.fade-in{
+    background-image:  url(no.2.avif);
+    opacity: 0.1;
+}
+.fade-in {
+	opacity: 1;
+	animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 1s;
+}
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    footer{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     section{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0.3;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+.p2{
+    font-size: 25px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    padding: 100px;
+}
+h1{
+    font-size: 50px;
+    text-align: center;
+    text-decoration: underline;
+}
+.p1{
+    font-size: 20px;
+    text-align: center;
+}
+h3{
+    text-align: center;
+    background-color: rgb(51, 50, 50);
+    color: white;
+    padding: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}

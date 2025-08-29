@@ -1,0 +1,150 @@
+    *{
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background-color: gray;
+      margin: 0;
+      padding: 0;
+    }
+
+    .contact-form {
+      max-width: 600px;
+      margin: 50px auto;
+      padding: 30px;
+      background-color: rgb(36, 36, 36);
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    }
+    @keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    header{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    footer{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     section{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .contact-form h2 {
+      margin-bottom: 20px;
+      font-size: 28px;
+      color: black;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 5px;
+      color: #555;
+    }
+
+    .form-group input,
+    .form-group textarea {
+        color: white;
+    border: none;
+    background-color: black;
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    resize: vertical;
+    font-size: 16px;
+    }
+
+    .form-group textarea {
+      height: 120px;
+    }
+
+    .form-group button {
+      background-color: rgb(14, 151, 206);
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 5px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+
+    .form-group button:hover {
+      background-color: #0056b3;
+    }
+.flexcontainer1{
+   font-family: cursive;
+    display: flex;
+    justify-content: end;
+    flex-direction: row;
+    padding: none;
+    height: 15px;
+    align-items: center;
+}
+.flexcontainer1 > div{
+    width: 100px;
+}
+header{
+    background-color: black;
+    margin: 1px;
+}
+a{
+    text-decoration: none;
+}
+a:link{
+    color: white;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+a:visited{
+    color: white;
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: darkgray;
+    margin: 5px;
+    padding: 20px;
+    width: auto;
+    border-radius: 5px;
+}    
+.end{
+    justify-self: flex-end;
+}

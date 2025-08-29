@@ -1,0 +1,261 @@
+.flex{
+  display: grid;
+  grid-template-columns: auto auto auto ;
+  justify-content: space-around;
+  column-gap: 20px;
+  align-content: space-evenly;
+  row-gap: 50px;
+}
+.flex > div{
+  margin: 10px;
+}
+.flexcontainer1{
+    display: flex;
+    justify-content: end;
+    flex-direction: row;
+    height: 0px;
+    align-items: center;
+}
+.flexcontainer1 > div{
+    width: 100px;
+}
+h3{
+  text-align: center;
+  margin: 10px;
+  font-size: 30px;
+}
+.a1{
+  text-decoration: underline;
+  font-size: 20px;
+}
+img{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+      border-radius: 10px;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+h3{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    } 
+.a1:hover{
+  color: white;
+} 
+.div2{
+  border: 3px solid black ;
+  width: 400px;
+  background-color: black;
+  color: white;
+  height: 450px;
+  border-radius: 10px;
+  font-weight: 100;
+  text-align: end;
+  box-shadow: 2rem;
+  border-bottom: 2px solid red;
+  border-right: 3px solid red;
+}
+.div2:hover{
+  opacity: 0.7;
+}
+.qa{
+  background-color: rgb(255, 0, 0);
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  margin: 20px;
+  font-size: 30px;
+}
+.qa:hover{
+  height: 45px;
+  transition: 0.3s;
+  background-color: rgb(8, 109, 8);
+}
+header{
+    background-color: black;
+    margin: 1px;
+    border-radius: 10px;
+}
+a{
+    text-decoration: none;
+}
+a:link{
+    color: white;
+}
+a:hover{
+    color: red;
+    text-decoration: underline;
+    opacity: 0.7;
+}
+a:visited{
+    color: white;
+}
+.fade-in{
+    background-color: rgb(194, 185, 185);
+}
+.fade-in {
+	opacity: 1;
+	animation-name: fadeInOpacity;
+	animation-iteration-count: 1;
+	animation-timing-function: ease-in;
+	animation-duration: 1s;
+}
+ .s{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+@keyframes fadeInOpacity {
+	0% {
+		opacity: 0.2;
+	}
+	100% {
+		opacity: 1;
+	}
+}
+ .a{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    h2{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 2s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    .q{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+    footer{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+     section{
+      opacity: 0;
+      transform: translateY(-50px);
+      animation: dropIn 1s ease-out forwards;
+    }
+
+@keyframes dropIn {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+.div1{
+    background-image: url(no.1.avif);
+    height: 500px;
+    color: white;
+    width: 100%; 
+    background-size: contain;  
+    padding: none; 
+    margin: none;
+    font-family: cursive;
+    border-radius: 10px;
+}
+h2{
+    text-align: center;
+    color: black;
+    font-size: 60px;
+    padding: auto;
+    text-decoration: underline
+}
+footer{
+    background-color: black;
+    text-align: center;
+    color: darkgray;
+    margin: 5px;
+    padding: 20px;
+    width: auto;
+    border-radius: 5px;
+}
+.s{
+    font-weight: 100px;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    opacity: 1.0;
+}
+h1{
+    font-size: 70px;
+}
+.sas{
+    width: 200px;
+    height: 200px;
+    margin: 5px;
+}
+h1{
+    color: white;
+    text-align: left;
+    padding: -10px;
+}
+.oa{
+    color: white;
+}
+.oa:hover{
+    opacity: 1.0;
+    animation: backwards;
+}
+.h1{
+    font-size: 40px;
+    padding: 2px;
+}
+.for{
+    margin: 10px;
+}
+#otc{
+  text-align: center;
+  background-color: white;
+}
